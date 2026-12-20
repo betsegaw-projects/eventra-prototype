@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Style guide | Eventra prototype</title>
+<link rel="stylesheet" href="shared/tokens.css">
+<link rel="stylesheet" href="shared/base.css">
+<style>
+  .page { max-width: 1040px; margin: 0 auto; padding: var(--s-4) var(--s-2) var(--s-6); }
+  section { margin-top: var(--s-5); }
+  section > h2 { margin-bottom: var(--s-2); }
+  .swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: var(--s-2); }
+  .sw { border: 1px solid var(--stroke-weak); border-radius: var(--r-md); overflow: hidden; background: var(--bg); }
+  .sw i { display: block; height: 56px; }
+  .sw div { padding: var(--s-1) var(--s-2); font-size: var(--fs-tiny); line-height: var(--lh-tiny); }
+  .grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: var(--s-3); }
+</style>
+</head>
+<body>
+<main id="main" class="page">
+  <header>
+    <p class="weak tiny">Eventra prototype · design system</p>
+    <h1>Style guide</h1>
+    <p class="long-text weak" style="margin-top:8px">Built from <i>Practical UI</i>: one brand colour, 8pt spacing, a 1.2 type scale and three button weights. Every text colour below meets WCAG 2.1 AA.</p>
+  </header>
+
+  <section aria-labelledby="c-h"><h2 id="c-h">Colour</h2>
+    <div class="swatches" id="sw"></div>
+  </section>
+
+  <section aria-labelledby="t-h"><h2 id="t-h">Type scale (1.2)</h2>
+    <div class="stack-s">
+      <h1>Heading 1 · 40 / 48</h1><h2>Heading 2 · 32 / 40</h2><h3>Heading 3 · 24 / 32</h3><h4>Heading 4 · 20 / 28</h4>
+      <p class="long-text">Long text · 18 / 28. Wedding planning has many moving parts, so keep lines between 40 and 80 characters and left-aligned.</p>
+      <p>Body · 16 / 24. Regular and <b>bold</b> only, in one sans-serif family.</p>
+      <p class="tiny weak">Tiny · 14 / 20, for meta text only.</p>
+      <p lang="am">አማርኛ ናሙና ጽሑፍ <span class="tiny weak">(draft, needs native review)</span></p>
+    </div>
+  </section>
+
+  <section aria-labelledby="b-h"><h2 id="b-h">Buttons</h2>
+    <div class="btn-row">
+      <button class="btn btn-primary" type="button">Primary</button>
+      <button class="btn btn-secondary" type="button">Secondary</button>
+      <button class="btn btn-tertiary" type="button">Tertiary</button>
+      <button class="btn btn-danger" type="button">Cancel booking</button>
+      <button class="btn btn-primary" type="button" disabled>Disabled</button>
+    </div>
+    <p class="tiny weak" style="margin-top:8px">One primary button per view. Targets are 48px high with at least 8px between them. Hover, press and focus are shown live.</p>
+  </section>
+
+  <section aria-labelledby="f-h"><h2 id="f-h">Form fields</h2>
+    <form class="grid2" id="demo-form" novalidate>
+      <div>
+        <div class="field"><label for="n1">Event name</label><span class="hint" id="h1">For example, “Abel and Meron’s wedding”</span><input id="n1" name="n1" type="text" aria-describedby="h1" autocomplete="off"></div>
+        <div class="field"><label for="n2">Guest count <span class="opt">(optional)</span></label><input id="n2" name="n2" class="w-sm" type="number" min="1"></div>
+        <div class="field invalid"><label for="n3">Phone number</label><span class="err" id="e3"><svg class="ic" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="m9 9 6 6M15 9l-6 6"/></svg><span>Enter a phone number like 0911 000 000</span></span><input id="n3" name="n3" type="tel" value="09" aria-invalid="true" aria-describedby="e3"></div>
+        <div class="field"><label for="n4">Sub-city</label><select id="n4" name="n4"><option>Bole</option><option>Yeka</option><option>Kirkos</option></select></div>
+      </div>
+      <div>
+        <fieldset class="field"><legend>Calendar to show first</legend>
+          <label class="choice"><input type="radio" name="cal" checked><span class="box"></span><span class="choice-text">Ethiopian</span></label>
+          <label class="choice"><input type="radio" name="cal"><span class="box"></span><span class="choice-text">Gregorian</span></label>
+        </fieldset>
+        <fieldset class="field"><legend>Notify me by</legend>
+          <label class="choice"><input type="checkbox" checked><span class="box"></span><span class="choice-text">SMS</span></label>
+          <label class="choice"><input type="checkbox"><span class="box"></span><span class="choice-text">Telegram <small>Optional</small></span></label>
+        </fieldset>
+        <label class="switch"><span>Show Amharic first</span><input type="checkbox" role="switch"><span class="track"></span></label>
+        <div class="field" style="margin-top:16px"><span class="label" id="st-l">Guests</span><div class="stepper" role="group" aria-labelledby="st-l"><button type="button" class="btn btn-secondary btn-icon" aria-label="Fewer guests">−</button><output aria-live="polite">250</output><button type="button" class="btn btn-secondary btn-icon" aria-label="More guests">+</button></div></div>
+      </div>
+    </form>
+  </section>
+
+  <section aria-labelledby="s-h"><h2 id="s-h">Status (colour + icon + text)</h2>
+    <div class="chip-row" id="badges"></div>
+    <div class="stack" style="margin-top:16px" id="banners"></div>
+  </section>
+
+  <section aria-labelledby="ch-h"><h2 id="ch-h">Charts</h2>
+    <div class="grid2" id="stats"></div>
+    <div class="card" style="margin-top:16px"><div id="line"></div></div>
+    <div class="grid2" style="margin-top:16px"><div class="card"><div id="bars"></div></div><div class="card"><div id="funnel"></div></div></div>
+  </section>
+</main>
+
+<script src="shared/icons.js"></script>
+<script src="shared/ui.js"></script>
+<script src="shared/data.js"></script>
+<script src="shared/charts.js"></script>
+<script>
+  EV.protoBar('index.html'); EV.skip('main');
+  var tok = [['--brand', 'Brand (interactive only)'], ['--text-strong', 'Text strong'], ['--text-weak', 'Text weak'], ['--stroke-strong', 'Stroke strong'], ['--stroke-weak', 'Stroke weak'], ['--fill', 'Fill'], ['--error', 'Error'], ['--warning', 'Warning'], ['--success', 'Success'], ['--brand-tint-2', 'Brand tint']];
+  var cs = getComputedStyle(document.documentElement);
+  document.getElementById('sw').innerHTML = tok.map(function (t) { var v = cs.getPropertyValue(t[0]).trim(); return '<div class="sw"><i style="background:' + v + '"></i><div><b>' + t[1] + '</b><br><span class="weak">' + v + '</span></div></div>'; }).join('');
+  document.getElementById('badges').innerHTML = ['confirmed', 'awaiting_deposit', 'requested', 'quoted', 'declined', 'disputed', 'cancelled', 'in_service'].map(function (s) { return EV.badge(s); }).join('');
+  document.getElementById('banners').innerHTML =
+    '<div class="banner info" role="note">' + EV.icon('info', 20) + '<div><b>Eventra does not hold your money.</b> Pay the vendor directly, then record the payment here.</div></div>' +
+    '<div class="banner warning" role="note">' + EV.icon('alert', 20) + '<div><b>Quote expires in 2 days.</b> Accept before 27 Dec 2026 to keep this price.</div></div>' +
+    '<div class="banner success" role="note">' + EV.icon('check-circle', 20) + '<div><b>Booking confirmed.</b> The vendor’s phone number is now visible.</div></div>';
+  var st = document.getElementById('stats');
+  [{ label: 'Quote requests', value: '312', delta: { text: '12% vs last 4 weeks', dir: 'up', good: true }, spark: EV.data.analytics.requests },
+   { label: 'Median reply time', value: '5.2 h', delta: { text: '0.8 h slower', dir: 'up', good: false }, spark: [5,4,5,6,5,4,5,6,6,5,6,5] },
+   { label: 'Open disputes', value: '2', delta: { text: 'no change', dir: 'flat' } }].forEach(function (x) { st.appendChild(EV.charts.stat(x)); });
+  var A = EV.data.analytics;
+  EV.charts.line(document.getElementById('line'), { title: 'Quote requests per week', subtitle: 'Last 12 weeks', labels: A.weeks, series: [{ name: 'Requests', values: A.requests }], area: true, endLabel: false, labelFmt: function (d) { var p = d.split('-'); return +p[2] + ' ' + ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][p[1]-1]; } });
+  EV.charts.bars(document.getElementById('bars'), { title: 'Bookings by category', rows: EV.data.byCategory.map(function (c) { return { name: c.name, value: c.bookings }; }).sort(function (a, b) { return b.value - a.value; }), xHead: 'Category', valHead: 'Bookings' });
+  EV.charts.funnel(document.getElementById('funnel'), { title: 'Booking funnel', rows: EV.data.funnel });
+</script>
+</body>
+</html>

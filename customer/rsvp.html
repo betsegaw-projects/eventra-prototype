@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<title>You are invited | Eventra prototype</title>
+<link rel="stylesheet" href="../shared/tokens.css">
+<link rel="stylesheet" href="../shared/base.css">
+<style>
+  body { background: var(--fill); }
+  .inv { max-width: 480px; margin: 0 auto; padding: var(--s-3) var(--s-2) var(--s-5); }
+  .invite { background: linear-gradient(160deg, var(--brand-tint-2), var(--bg) 60%); border-radius: var(--r-lg); padding: var(--s-4) var(--s-3); text-align: center; border: 1px solid var(--stroke-weak); }
+  .invite h1 { font-size: var(--fs-h2); line-height: var(--lh-h2); }
+</style>
+</head>
+<body>
+<main id="main" class="inv">
+  <article class="invite" aria-labelledby="t">
+    <p class="weak">You are invited to the wedding of</p>
+    <h1 id="t" style="margin:8px 0">Abel and Meron</h1>
+    <p class="date-big" id="dt" style="font-size:1.5rem;line-height:2rem;font-weight:700"></p>
+    <p class="weak" id="dt2"></p>
+    <p style="margin-top:16px">Sheba Garden Hall (fictional), Bole, Addis Ababa</p>
+  </article>
+  <section style="margin-top:24px" aria-labelledby="rt">
+    <h2 id="rt" style="font-size:var(--fs-h3);line-height:var(--lh-h3)">Will you come?</h2>
+    <form id="rf" novalidate style="margin-top:16px">
+      <div class="field"><label for="nm">Your name</label><input id="nm" name="nm" type="text" autocomplete="name"></div>
+      <fieldset class="field"><legend>Your reply</legend>
+        <label class="choice choice-card"><input type="radio" name="rs" value="accepted"><span class="box"></span><span class="choice-text">Yes, I will come</span></label>
+        <label class="choice choice-card"><input type="radio" name="rs" value="tentative"><span class="box"></span><span class="choice-text">Maybe, I will confirm later</span></label>
+        <label class="choice choice-card"><input type="radio" name="rs" value="declined"><span class="box"></span><span class="choice-text">Sorry, I cannot come</span></label>
+      </fieldset>
+      <div class="field"><label for="pt">People coming, including you</label><input id="pt" name="pt" type="number" min="1" max="10" value="1" class="w-xs"></div>
+      <div class="field"><label for="ms">A message for the couple <span class="opt">(optional)</span></label><textarea id="ms" name="ms" rows="3" maxlength="300"></textarea></div>
+      <button class="btn btn-primary btn-block" type="submit">Send my reply</button>
+    </form>
+    <div id="done" hidden class="banner success" role="status"></div>
+  </section>
+  <p class="tiny weak" style="margin-top:24px">We use your name only to tell the couple your reply. This is a prototype: nothing is sent.</p>
+</main>
+<script src="../shared/icons.js"></script><script src="../shared/ui.js"></script><script src="../shared/calendar.js"></script>
+<script>
+  EV.protoBar('../index.html'); EV.skip('main');
+  var b = EV.cal.both('2027-04-17', 'ethiopian', 'en'); document.getElementById('dt').textContent = b.main; document.getElementById('dt2').textContent = b.sub;
+  var f = document.getElementById('rf'); EV.clearOnInput(f);
+  f.addEventListener('submit', function (e) { e.preventDefault();
+    if (!EV.validate(f, [{ name: 'nm', label: 'your name', required: true, requiredMsg: 'Enter your name' }, { name: 'rs', label: 'reply', required: true, requiredMsg: 'Choose your reply' }])) return;
+    var d = document.getElementById('done'); d.innerHTML = EV.icon('check-circle', 20) + '<div><b>Thank you.</b> Your reply was sent to the couple. You can change it any time before the event.</div>'; d.hidden = false; f.hidden = true; d.setAttribute('tabindex', '-1'); d.focus(); });
+  var r = document.getElementsByName('rs'); </script>
+</body>
+</html>

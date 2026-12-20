@@ -1,0 +1,4 @@
+{ "name": "eventra-prototype-tests", "private": true, "version": "0.0.0",
+  "description": "Render, accessibility and keyboard checks for the Eventra prototype (dev only; the prototype itself has no dependencies).",
+  "scripts": { "test": "node run.mjs" },
+  "devDependencies": { "axe-core": "^4", "playwright-core": "^1" } }

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<title>Eventra prototype</title>
+<link rel="stylesheet" href="shared/tokens.css">
+<link rel="stylesheet" href="shared/base.css">
+<style>
+  body { background: var(--fill); }
+  .hub { max-width: 1040px; margin: 0 auto; padding: var(--s-5) var(--s-2) var(--s-6); }
+  .apps { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: var(--s-3); margin-top: var(--s-4); }
+  .app { display: flex; flex-direction: column; gap: var(--s-2); }
+  .app .ic-wrap { display: grid; place-items: center; width: 48px; height: 48px; border-radius: 14px; background: var(--brand-tint); color: var(--brand); }
+  .app ul { margin: 0; padding-left: var(--s-3); color: var(--text-weak); }
+  .app .btn { margin-top: auto; align-self: flex-start; }
+  ol.try li { margin-bottom: var(--s-1); }
+</style>
+</head>
+<body>
+<main id="main" class="hub">
+  <p class="weak tiny">Prototype for user testing · all data is fictional</p>
+  <h1>Eventra</h1>
+  <p class="long-text weak" style="margin-top:8px">A clickable prototype of the wedding-planning marketplace for Addis Ababa: what customers, vendors and our own team would use. Nothing is saved or sent.</p>
+
+  <div class="apps">
+    <section class="card app" aria-labelledby="a1"><span class="ic-wrap" id="i1"></span><h2 id="a1" style="font-size:var(--fs-h3);line-height:var(--lh-h3)">Customer app</h2><p>Plan a wedding from a phone: find vendors, ask for quotes, record payments, manage guests.</p><ul><li>Phone sign-in and consent</li><li>Vendor search and profiles</li><li>Quotes, bookings, payments</li><li>Event checklist, budget, guests, check-in</li></ul><a class="btn btn-primary" href="customer/index.html">Open customer app</a></section>
+    <section class="card app" aria-labelledby="a2"><span class="ic-wrap" id="i2"></span><h2 id="a2" style="font-size:var(--fs-h3);line-height:var(--lh-h3)">Vendor portal</h2><p>For vendors, or for our team acting on their behalf by phone.</p><ul><li>Requests and quotation editor</li><li>Availability and blocked dates</li><li>Services, earnings, reviews</li></ul><a class="btn btn-primary" href="vendor/index.html">Open vendor portal</a></section>
+    <section class="card app" aria-labelledby="a3"><span class="ic-wrap" id="i3"></span><h2 id="a3" style="font-size:var(--fs-h3);line-height:var(--lh-h3)">Back office</h2><p>For the Eventra team: run the marketplace day to day.</p><ul><li>Dashboard, operations board, reports</li><li>Vendor approvals, bookings, calendar</li><li>Finance, commissions, content</li><li>Roles, settings, audit log</li></ul><a class="btn btn-primary" href="admin/index.html">Open back office</a></section>
+  </div>
+
+  <section class="card" style="margin-top:var(--s-4)" aria-labelledby="try"><h2 id="try" style="font-size:var(--fs-h4);line-height:var(--lh-h4)">A good first walkthrough</h2>
+    <ol class="try" style="margin-top:12px;padding-left:24px">
+      <li>Customer app: sign in (code 123456), open <b>Lens and Light Studio</b>’s quote, accept it, then record a payment.</li>
+      <li>Vendor portal: open the <b>Requests</b> inbox, answer the new request with a quotation.</li>
+      <li>Back office: switch “view as” between roles to see what each can do. Approve a vendor in the queue. Reconcile a cash payment in Finance.</li>
+    </ol>
+    <p class="tiny weak" style="margin-top:12px">In the customer app, the sliders button (top right) switches network, data state and language. In the other apps add <code>?state=loading</code>, <code>?state=error</code> or <code>?role=analyst</code> to the address.</p>
+    <div class="btn-row" style="margin-top:16px"><a class="btn btn-secondary" href="styleguide.html">Style guide</a></div>
+  </section>
+  <p class="tiny weak" style="margin-top:24px">Amharic text is a draft and needs review by a native speaker before any real use. Place and business names are invented.</p>
+</main>
+<script src="shared/icons.js"></script><script src="shared/ui.js"></script>
+<script>
+  EV.protoBar(); EV.skip('main');
+  document.getElementById('i1').innerHTML = EV.icon('user', 26); document.getElementById('i2').innerHTML = EV.icon('store', 26); document.getElementById('i3').innerHTML = EV.icon('chart', 26);
+</script>
+</body>
+</html>

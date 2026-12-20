@@ -1,0 +1,72 @@
+/* =====================================================================
+   EVENTRA design tokens. Built from "Practical UI" (Adham Dannaway):
+   one brand colour + 5 tinted variations, system colours for status,
+   8pt spacing set, 1.2 type scale, regular + bold only.
+   Every text/background pair below was computed to meet WCAG 2.1 AA
+   (see prototype/README.md, "Contrast table"). Light theme only.
+   ===================================================================== */
+:root {
+  color-scheme: light;
+
+  /* ---- Brand + 5 variations (HSB hue 252) ---- */
+  --brand:          #5a3dcc;  /* interactive elements ONLY. 6.51:1 on fill, 7.06:1 white-on-brand */
+  --brand-hover:    #4c32b2;
+  --brand-press:    #3d2699;
+  --text-strong:    #211a3d;  /* 15.1:1 on fill: primary text */
+  --text-weak:      #60597a;  /* 6.0:1 on fill: secondary text */
+  --stroke-strong:  #7d7699;  /* 3.9:1 on fill: borders of inputs and controls */
+  --stroke-weak:    #e1dfeb;  /* decorative dividers only */
+  --fill:           #f6f5fa;  /* subtle background */
+  --bg:             #ffffff;
+
+  /* Brand tints for selected / hover layers (never used as text backgrounds for small weak text) */
+  --brand-tint:     #ece8fc;
+  --brand-tint-2:   #d8d0f7;  /* brand text on it: 4.8:1 */
+  --brand-tint-3:   #bcaef2;
+
+  /* ---- System colours: text >= 4.5:1, always paired with an icon + label ---- */
+  --error:          #c23035;  --error-fill:   #fcebeb;  --error-stroke:   #d9777a;
+  --warning:        #9e5808;  --warning-fill: #fcf1e3;  --warning-stroke: #d9a162;
+  --success:        #0a6630;  --success-fill: #e6faee;  --success-stroke: #62b284;
+
+  /* ---- Data viz (validated with the dataviz skill; brand-led order) ---- */
+  --series-1: #5a3dcc;  --series-2: #f47230;  --series-3: #00b894;  --series-4: #f2a600;
+  --seq-1: #b2a4eb; --seq-2: #907be0; --seq-3: #6f56d6; --seq-4: #553ac2; --seq-5: #3b239e;
+  --grid: #e7e5ef;  --axis: #c9c5d8;  --muted-mark: #c9c5d8;
+
+  /* ---- Spacing (8pt grid): XS 8, S 16, M 24, L 32, XL 48, XXL 80 (+4 for tight pairs) ---- */
+  --s-0: 4px;  --s-1: 8px;  --s-2: 16px;  --s-3: 24px;  --s-4: 32px;  --s-5: 48px;  --s-6: 80px;
+
+  /* ---- Type scale 1.2 (rounded), line heights divisible by 4 ---- */
+  --font: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Ethiopic", "Abyssinica SIL", "Nyala", sans-serif;
+  --fs-h1: 2.5rem;   --lh-h1: 3rem;      /* 40 / 48 */
+  --fs-h2: 2rem;     --lh-h2: 2.5rem;    /* 32 / 40 */
+  --fs-h3: 1.5rem;   --lh-h3: 2rem;      /* 24 / 32 */
+  --fs-h4: 1.25rem;  --lh-h4: 1.75rem;   /* 20 / 28 */
+  --fs-long: 1.125rem; --lh-long: 1.75rem; /* 18 / 28 : long body text */
+  --fs-body: 1rem;   --lh-body: 1.5rem;  /* 16 / 24 */
+  --fs-tiny: 0.875rem; --lh-tiny: 1.25rem; /* 14 / 20 : meta text only */
+
+  /* ---- Shape, depth, motion ---- */
+  --r-sm: 8px; --r-md: 12px; --r-lg: 16px; --r-pill: 999px;
+  --shadow-1: 0 1px 2px rgba(33,26,61,.06), 0 2px 8px rgba(33,26,61,.06);
+  --shadow-2: 0 2px 4px rgba(33,26,61,.06), 0 12px 32px rgba(33,26,61,.12);
+  --focus: 0 0 0 2px var(--bg), 0 0 0 5px var(--brand);   /* 3px ring, >= 3:1 against both sides */
+  --ease: cubic-bezier(.2,.7,.2,1);
+  --dur: 150ms;
+
+  /* ---- Targets ---- */
+  --target: 48px;        /* mobile / primary controls (book: >= 48pt) */
+  --target-dense: 44px;  /* dense desktop tables; still above WCAG 2.2's 24px and the 44px guidance */
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --dur: 0.01ms; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}
+
+/* Windows high contrast / forced colours: keep system colours for controls and borders */
+@media (forced-colors: active) {
+  .btn, .field input, .field select, .field textarea, .card, .badge { border: 1px solid CanvasText; }
+  :focus-visible { outline: 3px solid Highlight; }
+}

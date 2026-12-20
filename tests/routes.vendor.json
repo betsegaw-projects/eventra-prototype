@@ -1,0 +1,7 @@
+{ "init": "", "routes": [
+ {"id":"dash","url":"vendor/index.html#/dashboard"},{"id":"dash-load","url":"vendor/index.html?state=loading#/dashboard"},{"id":"dash-err","url":"vendor/index.html?state=error#/dashboard"},
+ {"id":"inbox","url":"vendor/index.html#/inbox"},{"id":"req","url":"vendor/index.html#/inbox/r1"},{"id":"req-done","url":"vendor/index.html#/inbox/r4"},
+ {"id":"req-err","url":"vendor/index.html#/inbox/r1","after":"document.querySelector('#pp').value='';document.querySelector('#qf button[type=submit]').click()"},
+ {"id":"cal","url":"vendor/index.html#/calendar"},{"id":"cal-err","url":"vendor/index.html#/calendar","after":"document.querySelector('#bf button[type=submit]').click()"},
+ {"id":"svc","url":"vendor/index.html#/services"},{"id":"profile","url":"vendor/index.html#/profile"},{"id":"earn","url":"vendor/index.html#/earnings"},{"id":"rev","url":"vendor/index.html#/reviews"},{"id":"nf","url":"vendor/index.html#/zzz"}
+]}

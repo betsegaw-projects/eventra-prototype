@@ -1,0 +1,13 @@
+{ "init": "", "routes": [
+ {"id":"dash","url":"admin/index.html#/dashboard"},{"id":"dash-loading","url":"admin/index.html?state=loading#/dashboard"},{"id":"dash-error","url":"admin/index.html?state=error#/dashboard"},
+ {"id":"dash-analyst","url":"admin/index.html?role=analyst#/dashboard"},
+ {"id":"ops","url":"admin/index.html#/ops"},{"id":"vendors-q","url":"admin/index.html#/vendors"},{"id":"vendors-all","url":"admin/index.html#/vendors?tab=all"},
+ {"id":"vendor","url":"admin/index.html#/vendors/v24"},{"id":"vendor-x","url":"admin/index.html#/vendors/v26"},{"id":"bookings","url":"admin/index.html#/bookings"},
+ {"id":"booking","url":"admin/index.html#/bookings/b10"},{"id":"booking-q","url":"admin/index.html#/bookings/b2"},{"id":"cal","url":"admin/index.html#/calendar"},{"id":"cal2","url":"admin/index.html#/calendar?v=v9&m=2026-12"},
+ {"id":"cust","url":"admin/index.html#/customers"},{"id":"fin","url":"admin/index.html#/finance"},{"id":"fin-pay","url":"admin/index.html#/finance?tab=payments"},{"id":"fin-com","url":"admin/index.html#/finance?tab=comm"},
+ {"id":"fin-denied","url":"admin/index.html?role=content#/finance?tab=comm"},
+ {"id":"rep","url":"admin/index.html#/reports"},{"id":"rep-cat","url":"admin/index.html#/reports?r=category"},{"id":"rep-area","url":"admin/index.html#/reports?r=area"},{"id":"rep-trend","url":"admin/index.html#/reports?r=trend"},{"id":"rep-val","url":"admin/index.html#/reports?r=value"},
+ {"id":"content","url":"admin/index.html?role=super_admin#/content"},{"id":"content-faq","url":"admin/index.html?role=super_admin#/content?tab=faq"},{"id":"content-tpl","url":"admin/index.html?role=super_admin#/content?tab=template"},
+ {"id":"settings","url":"admin/index.html?role=super_admin#/settings"},{"id":"staff","url":"admin/index.html?role=super_admin#/staff"},{"id":"audit","url":"admin/index.html?role=super_admin#/audit"},
+ {"id":"denied-staff","url":"admin/index.html#/staff"},{"id":"nf","url":"admin/index.html#/zzz"}
+]}

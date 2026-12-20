@@ -1,0 +1,11 @@
+import { launch, BASE } from './lib.mjs';
+const b = await launch(); const p = await (await b.newContext({ viewport: { width: 390, height: 800 } })).newPage();
+await p.goto(BASE + '/admin/index.html#/dashboard'); await p.waitForTimeout(400);
+await p.click('#menu'); await p.waitForTimeout(300);
+const f1 = await p.evaluate(() => document.activeElement.textContent.trim().slice(0, 20));
+await p.screenshot({ path: 'out/drawer-open.png' });
+await p.keyboard.press('Escape'); await p.waitForTimeout(200);
+console.log('focus on open:', f1, '| after Esc focus on menu button:', await p.evaluate(() => document.activeElement.id === 'menu'), '| drawer closed:', await p.evaluate(() => !document.body.classList.contains('nav-open')));
+await p.click('#menu'); await p.click('[data-nav=finance]'); await p.waitForTimeout(300);
+console.log('nav click closes drawer & routes:', await p.evaluate(() => !document.body.classList.contains('nav-open') && location.hash));
+await b.close();
