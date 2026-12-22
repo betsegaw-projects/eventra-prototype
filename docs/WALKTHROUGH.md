@@ -68,7 +68,7 @@ Pick **Venues**. The list shows four fictional vendors, each with a photo, a Ver
 ![Home screen](walkthrough/img/05-home.webp) ![Venue list with photos](walkthrough/img/06-venues.webp)
 
 **What to notice:**
-- Photos are stock images and are labelled “Sample image (fictional vendor)” on the vendor page. They are not the vendors' own work. Credits: [`prototype/shared/img/CREDITS.md`](../shared/img/CREDITS.md). Only five of the eight categories have photos so far; catering, photo and beauty still use drawn placeholders.
+- Photos are stock images and are labelled “Sample image (fictional vendor)” on the vendor page. They are not the vendors' own work. Credits: [`shared/img/CREDITS.md`](../shared/img/CREDITS.md). Only five of the eight categories have photos so far; catering, photo and beauty still use drawn placeholders.
 - Prices come in Ethiopian birr and dates show both calendars (for example “9 Miazia 2019 E.C.” beside “17 Apr 2027”).
 
 ### 1.3 A vendor's privacy rule
