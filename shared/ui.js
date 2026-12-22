@@ -193,7 +193,9 @@
   /* ---------- placeholder art (decorative, deterministic). Real photography replaces this. ---------- */
   function hash(s) { var h = 2166136261; for (var i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return h >>> 0; }
   var PAL = [['#d8d0f7', '#907be0', '#5a3dcc'], ['#fde7d9', '#f6a77c', '#d1561a'], ['#d6f4ec', '#6fd3b9', '#0b8a6c'], ['#fcefc8', '#f2c75a', '#a87400'], ['#fadcea', '#ee9dc0', '#b0366f'], ['#dbe7fb', '#82acef', '#2a5db0']];
-  EV.art = function (seed, kind) {
+  var IMG = (doc.currentScript && doc.currentScript.src || '').replace(/ui\.js.*$/, '') + 'img/';
+  var PHOTOS = { venue: 3, decor: 3, cake: 3, car: 3, music: 3 }; /* photos per category in shared/img; others keep the SVG */
+  EV.art = function (seed, kind, opts) {
     var h = hash(seed + (kind || '')), p = PAL[h % PAL.length], r = (h >> 3) % 40;
     var m = '';
     switch (kind) {
@@ -207,10 +209,14 @@
       case 'beauty': m = '<path d="M140 150c-30-10-40-50-10-70 20 20 40 30 30 70z" fill="' + p[1] + '" opacity=".6"/><circle cx="200" cy="100" r="30" fill="' + p[0] + '"/><circle cx="200" cy="100" r="12" fill="' + p[2] + '" opacity=".55"/>'; break;
       default: m = '<circle cx="' + (80 + r * 3) + '" cy="110" r="46" fill="' + p[1] + '" opacity=".55"/><circle cx="' + (230 - r * 2) + '" cy="90" r="64" fill="' + p[2] + '" opacity=".28"/>';
     }
-    return '<svg class="art" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="320" height="200" fill="' + p[0] + '"/>' +
+    var svg = '<svg class="art" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="320" height="200" fill="' + p[0] + '"/>' +
       '<circle cx="' + (40 + r * 5) + '" cy="30" r="90" fill="' + p[1] + '" opacity=".22"/>' + m + '</svg>';
+    var n = PHOTOS[kind]; if (!n) return svg;
+    var i = ((parseInt(String(seed).replace(/\D/g, ""), 10) || hash(seed)) % n) + 1, b = IMG + kind + '-' + i, o = opts || {};
+    /* Decorative photo over the SVG: the card already carries the vendor name, so alt is empty. A missing file removes the img and the SVG shows. */
+    return svg + '<img class="art-img" src="' + b + '-480.webp" srcset="' + b + '-480.webp 480w, ' + b + '-960.webp 960w" sizes="' + (o.sizes || '(max-width: 480px) 100vw, 480px') + '" width="960" height="600" alt="" decoding="async"' + (o.eager ? '' : ' loading="lazy"') + ' onerror="this.remove()">';
   };
-  EV.artBox = function (seed, kind, extra) { return '<div class="art-box ' + (extra || '') + '">' + EV.art(seed, kind) + '</div>'; };
+  EV.artBox = function (seed, kind, extra, opts) { return '<div class="art-box ' + (extra || '') + '">' + EV.art(seed, kind, opts) + '</div>'; };
 
   EV.emptyState = function (title, body, actionHtml, icon) {
     return '<div class="empty"><div class="ill">' + EV.icon(icon || 'inbox', 96) + '</div><h2>' + EV.esc(title) + '</h2><p>' + EV.esc(body) + '</p>' + (actionHtml || '') + '</div>';

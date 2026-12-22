@@ -66,4 +66,8 @@ Executed result: calendar 0 mismatches; 249 page-views (customer 111, admin 96, 
 - Fictional phones are `+251 000 000 0NN` (not a valid mobile prefix) and never rendered as `tel:` links.
 
 ## NOT verified
-Screen reader (NVDA/VoiceOver/TalkBack) · Safari/iOS/Firefox · real low-end Android · Amharic copy quality · real photography · usability with real users · data is synthetic so no performance-at-scale claim. axe finds only a subset of WCAG issues.
+Screen reader (NVDA/VoiceOver/TalkBack) · Safari/iOS/Firefox · real low-end Android · Amharic copy quality · real photography (sample stock photos for 5 of 8 categories, none Ethiopian-specific; catering, photo and beauty still SVG) · usability with real users · data is synthetic so no performance-at-scale claim. axe finds only a subset of WCAG issues.
+
+## Photos
+
+Vendor cards and the vendor page use stock photos from Pexels for venues, decoration, cakes, cars and music (`shared/img/`, 2 sizes each as WebP, 1 MB in all, lazy-loaded below the fold). Credits, licence and the changes made are in `shared/img/CREDITS.md` and on the app's Privacy page. Photos are decorative (`alt=""`) because the card already names the vendor; the vendor page keeps the "Sample image (fictional vendor)" tag. If a file fails to load, the SVG placeholder shows instead. Selection rules: no identifiable faces, no readable brands or number plates.
