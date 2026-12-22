@@ -1,0 +1,514 @@
+{
+ "00-hub": {
+  "text": "Skip to main content\nPrototype. Fictional data. Nothing is saved or sent.\nReset demo\n\nPrototype for user testing · all data is fictional\n\nEventra\n\nA clickable prototype of the wedding-planning marketplace for Addis Ababa: what customers, vendors and our own team would use. Nothing is saved or sent.\n\nCustomer app\n\nPlan a wedding from a phone: find vendors, ask for quotes, record payments, manage guests.\n\nPhone sign-in and consent\nVendor search and profiles\nQuotes, bookings, payments\nEvent checklist, budget, guests, check-in\nOpen customer app\nVendor portal\n\nFor vendors, or for our team acting on their behalf by phone.\n\nRequests and quotation editor\nAvailability and blocked dates\nServices, earnings, reviews\nOpen vendor portal\nBack office\n\nFor the Eventra team: run the marketplace day to day.\n\nDashboard, operations board, reports\nVendor approvals, bookings, calendar\nFinance, commissions, content\nRoles, settings, audit log\nOpen back office\nA good first walkthrough\nCustomer app: sign in (code 123456), open Lens and Light Studio’s quote, accept it, then record a payment.\nVendor portal: open the Requests inbox, answer the new request with a quotation.\nBack office: switch “view as” between roles to see what each can do. Approve a vendor in the queue. Reconcile a cash payment in Finance.\n\nIn the customer app, the sliders button (top right) switches network, data state and language. In the other apps add ?state=loading, ?state=error or ?role=analyst to the address.\n\nStyle guide\n\nAmharic text is a draft and needs review by a native speaker before any real use. Place and business names are invented.",
+  "url": "/index.html",
+  "title": "Eventra prototype",
+  "h1": "Eventra",
+  "h2": [
+   "Customer app",
+   "Vendor portal",
+   "Back office",
+   "A good first walkthrough"
+  ],
+  "badges": [],
+  "errors": []
+ },
+ "01-onboarding-language": {
+  "text": "Skip to main content\nPrototype. Fictional data. Nothing is saved or sent.\nAll prototypes\nReset demo\nE\nEventra\nPlan your wedding with trusted vendors\n\nCompare vendors in Addis Ababa, get quotes and keep every booking in one place.\n\nLanguage\nEnglish\nአማርኛ (draft)\nContinue\nWelcome",
+  "url": "customer/index.html",
+  "title": "Welcome | Eventra prototype",
+  "h1": "Plan your wedding with trusted vendors",
+  "h2": [],
+  "badges": [],
+  "errors": []
+ },
+ "02-phone": {
+  "text": "Skip to main content\nPrototype. Fictional data. Nothing is saved or sent.\nAll prototypes\nReset demo\nYour phone number\n\nWe send a 6-digit code by SMS. No password to remember.\n\nPhone number\nEthiopian mobile number, for example 0911 000 000\n+251\nSend code\n\nPrototype: no SMS is sent. Any valid-looking number works, and the code is 123456.\n\nWelcome",
+  "url": "customer/index.html",
+  "title": "Welcome | Eventra prototype",
+  "h1": "Your phone number",
+  "h2": [],
+  "badges": [],
+  "errors": []
+ },
+ "03-phone-error": {
+  "text": "Skip to main content\nPrototype. Fictional data. Nothing is saved or sent.\nAll prototypes\nReset demo\nYour phone number\n\nWe send a 6-digit code by SMS. No password to remember.\n\nFix 1 problem to continue\nEnter phone number\nPhone number\nEnter phone number\nEthiopian mobile number, for example 0911 000 000\n+251\nSend code\n\nPrototype: no SMS is sent. Any valid-looking number works, and the code is 123456.\n\nWelcome",
+  "url": "customer/index.html",
+  "title": "Welcome | Eventra prototype",
+  "h1": "Your phone number",
+  "h2": [
+   "Fix 1 problem to continue"
+  ],
+  "badges": [],
+  "errors": [
+   "Enter phone number"
+  ]
+ },
+ "04-code-consent": {
+  "text": "Skip to main content\nPrototype. Fictional data. Nothing is saved or sent.\nAll prototypes\nReset demo\nEnter the code\n\nWe sent a code to your phone.\n\n6-digit code\nPrototype code: 123456\nI agree to the privacy notice and that Eventra shares my name and phone with a vendor only when I ask for a quote.\nVerify and continue\nWelcome",
+  "url": "customer/index.html",
+  "title": "Welcome | Eventra prototype",
+  "h1": "Enter the code",
+  "h2": [],
+  "badges": [],
+  "errors": []
+ },
+ "05-home": {
+  "text": "Skip to main content\nPrototype. Fictional data. Nothing is saved or sent.\nAll prototypes\nReset demo\nE\nEventra\n\nHello Abel\n\nPlan your wedding with trusted vendors\nSearch vendors\nYour event\n\nYour wedding\n\n9 Miazia 2019 E.C.\n\n17 Apr 2027\n\n118\n\ndays to go\n\n1 of 8 vendor types booked\nOpen\nA quote is waiting\nLens and Light Studio (fictional) sent you ETB 35,000. Review the quote\nFind vendors\nVenues\n4 vendors\nCatering\n4 vendors\nPhoto and video\n3 vendors\nDecoration\n3 vendors\nMusic and DJ\n3 vendors\nWedding cars\n2 vendors\nCakes\n2 vendors\nBeauty and attire\n2 vendors\nPrefer to talk?\n\nOur planning team can contact vendors for you. Call us or ask for a callback.\n\nRequest a callback\nHome\nMy events\nAlerts\n3\nMe\nHome",
+  "url": "customer/index.html#/home",
+  "title": "Home | Eventra prototype",
+  "h1": "Plan your wedding with trusted vendors",
+  "h2": [
+   "Your event",
+   "Find vendors"
+  ],
+  "badges": [],
+  "errors": []
+ },
+ "06-venues": {
+  "text": "Skip to main content\nPrototype. Fictional data. Nothing is saved or sent.\nAll prototypes\nReset demo\nVenues\nSearch by name\nSub-city\nAll sub-cities\nBole\nYeka\nKirkos\nArada\nLideta\nNifas Silk-Lafto\nKolfe Keranio\nGullele\nAddis Ketema\nAkaky Kaliti\nLemi Kura\nSort by\nTop rated\nPrice: low to high\nPrice: high to low\n\n4 vendors\n\nEntoto View Terrace (fictional)\nVerified\n\nYeka\n4.8\n(19)\nout of 5, from reviews\n\nFrom ETB 31,000 per event\n\nSheba Garden Hall (fictional)\nVerified\n\nBole\n4.7\n(41)\nout of 5, from reviews\n\nFrom ETB 85,000 per event\n\nLalibela Court (fictional)\nVerified\n\nKirkos\n4.4\n(27)\nout of 5, from reviews\n\nFrom ETB 42,000 per event\n\nMeskel Square Hall (fictional)\nVerified\n\nArada\n4.1\n(12)\nout of 5, from reviews\n\nFrom ETB 110,000 per event\n\nHome\nMy events\nAlerts\n3\nMe\nVenues",
+  "url": "customer/index.html#/category/venue",
+  "title": "Venues | Eventra prototype",
+  "h1": "Venues",
+  "h2": [],
+  "badges": [
+   "Verified"
+  ],
+  "errors": []
+ },
+ "07-vendor-phone-hidden": {
+  "text": "Skip to main content\nPrototype. Fictional data. Nothing is saved or sent.\nAll prototypes\nReset demo\nLens and Light Studio (fictional)\nSample image (fictional vendor)\nLens and Light Studio (fictional)\n\nVerified by Eventra\n4.8\n(54)\nout of 5, from reviews\nBole, Addis Ababa\n\n Usually replies in 3 hours\n\nAbout\n\nFull-day coverage, edited gallery in 14 days, printed album option. Two photographers.\n\nExperience\n14 years\nLanguages\nAmharic, English\nPackages\n\nPrices are a guide. The vendor confirms an exact quote for your date.\n\nEssential\n\nCore service, standard setup\n\nETB 24,500\nClassic Popular\n\nMost popular. Adds extras and a coordinator\n\nETB 35,000\nPremium\n\nFull service with priority setup\n\nETB 49,000\nCheck your date\nEvent date\n\nPick a date to see if the vendor is free.\n\nContact\nThe phone number is shown after your booking is confirmed. This protects vendors and you. Message them any time through Eventra.\nReviews\nAbeba T.\n5\nout of 5\n\nEverything was on time and the team was kind to our elders. We would book again.\n\n2 Tekemt 2019 E.C. (12 Oct 2026) · Verified booking\n\nDawit M.\n4\nout of 5\n\nGood quality. Setup started a little late but they made up for it.\n\n18 Meskerem 2019 E.C. (28 Sept 2026) · Verified booking\n\nRahel G.\n5\nout of 5\n\nThey listened to what we wanted and stayed within our budget.\n\n28 Nehasse 2018 E.C. (3 Sept 2026) · Verified booking\n\nSamuel K.\n4\nout of 5\n\nProfessional and clear about prices. The final bill matched the quote.\n\n11 Nehasse 2018 E.C. (17 Aug 2026) · Verified booking\n\nView your request\nHome\nMy events\nAlerts\n3\nMe\nLens and Light Studio (fictional)",
+  "url": "customer/index.html#/vendor/v9",
+  "title": "Lens and Light Studio (fictional) | Eventra prototype",
+  "h1": "Lens and Light Studio (fictional)",
+  "h2": [
+   "About",
+   "Packages",
+   "Check your date",
+   "Contact",
+   "Reviews"
+  ],
+  "badges": [
+   "Verified by Eventra",
+   "Popular"
+  ],
+  "errors": []
+ },
+ "08-vendor-phone-shown": {
+  "text": "Skip to main content\nPrototype. Fictional data. Nothing is saved or sent.\nAll prototypes\nReset demo\nSheba Garden Hall (fictional)\nSample image (fictional vendor)\nSheba Garden Hall (fictional)\n\nVerified by Eventra\n4.7\n(41)\nout of 5, from reviews\nBole, Addis Ababa\n\n Usually replies in 1 day\n\nAbout\n\nIndoor hall with a garden, stage, parking and a bridal room. Setup help included on the day.\n\nExperience\n4 years\nLanguages\nAmharic, English, Afaan Oromo\nCapacity\n400 to 1200 guests\nPackages\n\nPrices are a guide. The vendor confirms an exact quote for your date.\n\nEssential\n\nCore service, standard setup\n\nETB 59,500\nClassic Popular\n\nMost popular. Adds extras and a coordinator\n\nETB 85,000\nPremium\n\nFull service with priority setup\n\nETB 119,000\nCheck your date\nEvent date\n\nPick a date to see if the vendor is free.\n\nContact\n\n+251 000 000 010\n(fictional number)\n\nReviews\nAbeba T.\n5\nout of 5\n\nEverything was on time and the team was kind to our elders. We would book again.\n\n2 Tekemt 2019 E.C. (12 Oct 2026) · Verified booking\n\nDawit M.\n4\nout of 5\n\nGood quality. Setup started a little late but they made up for it.\n\n18 Meskerem 2019 E.C. (28 Sept 2026) · Verified booking\n\nRahel G.\n5\nout of 5\n\nThey listened to what we wanted and stayed within our budget.\n\n28 Nehasse 2018 E.C. (3 Sept 2026) · Verified booking\n\nSamuel K.\n4\nout of 5\n\nProfessional and clear about prices. The final bill matched the quote.\n\n11 Nehasse 2018 E.C. (17 Aug 2026) · Verified booking\n\nView your request\nHome\nMy events\nAlerts\n3\nMe\nSheba Garden Hall (fictional)",
+  "url": "customer/index.html#/vendor/v1",
+  "title": "Sheba Garden Hall (fictional) | Eventra prototype",
+  "h1": "Sheba Garden Hall (fictional)",
+  "h2": [
+   "About",
+   "Packages",
+   "Check your date",
+   "Contact",
+   "Reviews"
+  ],
+  "badges": [
+   "Verified by Eventra",
+   "Popular"
+  ],
+  "errors": []
+ },
+ "09-quote-received": {
+  "text": "Skip to main content\nPrototype. Fictional data. Nothing is saved or sent.\nAll prototypes\nReset demo\nLens and Light Studio (fictional)\n\nBooking EVT-26002\n\nLens and Light Studio (fictional)\n\nClassic · 9 Miazia 2019 E.C. (17 Apr 2027)\n\nQuote received\nRequest sent\nQuote received\n(current step)\nDeposit\nConfirmed\nCompleted\nQuote\nClassic\nETB 35,000\nDeposit to confirm (20%)\nETB 7,000\nValid until\n18 Tahsas 2019 E.C.\nYou pay the vendor directly. Eventra does not hold your money.\nAccept this quote\nDecline\nMessages\nNo messages yet. Ask the vendor a question.\nMessage to Lens and Light Studio (fictional)\nDo not share bank or card details in messages.\nSend message\nNeed to change something?\nCancel this booking\nReport a problem\nHome\nMy events\nAlerts\n3\nMe\nBooking EVT-26002",
+  "url": "customer/index.html#/booking/b2",
+  "title": "Booking EVT-26002 | Eventra prototype",
+  "h1": "Lens and Light Studio (fictional)",
+  "h2": [
+   "Quote",
+   "Messages",
+   "Need to change something?"
+  ],
+  "badges": [
+   "Quote received"
+  ],
+  "errors": []
+ },
+ "10-accept-confirm": {
+  "text": "Skip to main content\nPrototype. Fictional data. Nothing is saved or sent.\nAll prototypes\nReset demo\nLens and Light Studio (fictional)\n\nBooking EVT-26002\n\nLens and Light Studio (fictional)\n\nClassic · 9 Miazia 2019 E.C. (17 Apr 2027)\n\nQuote received\nRequest sent\nQuote received\n(current step)\nDeposit\nConfirmed\nCompleted\nQuote\nClassic\nETB 35,000\nDeposit to confirm (20%)\nETB 7,000\nValid until\n18 Tahsas 2019 E.C.\nYou pay the vendor directly. Eventra does not hold your money.\nAccept this quote\nDecline\nMessages\nNo messages yet. Ask the vendor a question.\nMessage to Lens and Light Studio (fictional)\nDo not share bank or card details in messages.\nSend message\nNeed to change something?\nCancel this booking\nReport a problem\nHome\nMy events\nAlerts\n3\nMe\nBooking EVT-26002\nAccept this quote?\n\nThe vendor holds your date. You then pay the ETB 7,000 deposit directly to them and record it here.\n\nAccept quote\nNot yet",
+  "url": "customer/index.html#/booking/b2",
+  "title": "Booking EVT-26002 | Eventra prototype",
+  "h1": "Lens and Light Studio (fictional)",
+  "h2": [
+   "Quote",
+   "Messages",
+   "Need to change something?"
+  ],
+  "badges": [
+   "Quote received"
+  ],
+  "errors": []
+ },
+ "11-awaiting-deposit": {
+  "text": "Skip to main content\nPrototype. Fictional data. Nothing is saved or sent.\nAll prototypes\nReset demo\nLens and Light Studio (fictional)\n\nBooking EVT-26002\n\nLens and Light Studio (fictional)\n\nClassic · 9 Miazia 2019 E.C. (17 Apr 2027)\n\nAwaiting deposit\nRequest sent\nQuote received\nDeposit\n(current step)\nConfirmed\nCompleted\nPayments\nAgreed price\nETB 35,000\nRecorded so far\nETB 0\nStill to pay vendor\nETB 35,000\nRecord a payment\n\nPaid the vendor already? Tell us here so your plan stays correct.\n\nMessages\nNo messages yet. Ask the vendor a question.\nMessage to Lens and Light Studio (fictional)\nDo not share bank or card details in messages.\nSend message\nNeed to change something?\nCancel this booking\nReport a problem\nHome\nMy events\nAlerts\n3\nMe\nBooking EVT-26002\nQuote accepted. Date held for 3 days.",
+  "url": "customer/index.html#/booking/b2",
+  "title": "Booking EVT-26002 | Eventra prototype",
+  "h1": "Lens and Light Studio (fictional)",
+  "h2": [
+   "Payments",
+   "Messages",
+   "Need to change something?"
+  ],
+  "badges": [
+   "Awaiting deposit"
+  ],
+  "errors": []
+ },
+ "12-record-payment": {
+  "text": "Skip to main content\nPrototype. Fictional data. Nothing is saved or sent.\nAll prototypes\nReset demo\nRecord a payment\nEventra does not hold your money. Pay Lens and Light Studio (fictional) yourself, then record it here. Never send money to an Eventra staff member.\nVendor\nLens and Light Studio (fictional)\nStill to pay vendor\nETB 35,000\nAmount you paid (ETB)\nHow did you pay?\nTelebirr\nCBE Birr\nBank transfer\nCash\nTransaction reference\nThe code in your Telebirr, CBE Birr or bank message. Cash payments: write the receipt number.\nDate paid\nPhoto of receipt (optional)\nHelps our team check it faster. JPG or PNG, up to 5 MB.\nRecord payment\n\nThe vendor is asked to confirm. Until then it shows as pending.\n\nRecord a payment\nQuote accepted. Date held for 3 days.",
+  "url": "customer/index.html#/pay/b2",
+  "title": "Record a payment | Eventra prototype",
+  "h1": "Record a payment",
+  "h2": [],
+  "badges": [],
+  "errors": []
+ },
+ "13-payment-errors": {
+  "text": "Skip to main content\nPrototype. Fictional data. Nothing is saved or sent.\nAll prototypes\nReset demo\nRecord a payment\nEventra does not hold your money. Pay Lens and Light Studio (fictional) yourself, then record it here. Never send money to an Eventra staff member.\nVendor\nLens and Light Studio (fictional)\nStill to pay vendor\nETB 35,000\nFix 2 problems to continue\nThat is more than the ETB 35,000 still to pay\nThis reference is already recorded. Check the code in your payment message\nAmount you paid (ETB)\nThat is more than the ETB 35,000 still to pay\nHow did you pay?\nTelebirr\nCBE Birr\nBank transfer\nCash\nTransaction reference\nThis reference is already recorded. Check the code in your payment message\nThe code in your Telebirr, CBE Birr or bank message. Cash payments: write the receipt number.\nDate paid\nPhoto of receipt (optional)\nHelps our team check it faster. JPG or PNG, up to 5 MB.\nRecord payment\n\nThe vendor is asked to confirm. Until then it shows as pending.\n\nRecord a payment",
+  "url": "customer/index.html#/pay/b2",
+  "title": "Record a payment | Eventra prototype",
+  "h1": "Record a payment",
+  "h2": [
+   "Fix 2 problems to continue"
+  ],
+  "badges": [],
+  "errors": [
+   "That is more than the ETB 35,000 still to pay",
+   "This reference is already recorded. Check the code in your payment message"
+  ]
+ },
+ "14-receipt": {
+  "text": "Skip to main content\nPrototype. Fictional data. Nothing is saved or sent.\nAll prototypes\nReset demo\nE\nEventra\nWe recorded your payment\n\nLens and Light Studio (fictional) will confirm it. Until then it shows as pending.\n\nAmount\nETB 7,000\nMethod\nTelebirr\nReference\nTB-NEW-0001\nStatus\nPending\nBack to booking\nHome\nMy events\nAlerts\n3\nMe\nPayment recorded",
+  "url": "customer/index.html#/receipt/b2",
+  "title": "Payment recorded | Eventra prototype",
+  "h1": "We recorded your payment",
+  "h2": [],
+  "badges": [
+   "Pending"
+  ],
+  "errors": []
+ },
+ "15-event": {
+  "text": "Skip to main content\nPrototype. Fictional data. Nothing is saved or sent.\nAll prototypes\nReset demo\nAbel and Meron’s wedding\nOverview\nVendors\nTasks\nBudget\nGuests\n\nEvent date\n\n9 Miazia 2019 E.C.\n\n17 Apr 2027 · 118 days to go\n\n320 guests · Bole\n\nBudget\n\nETB 120,000 recorded of ETB 850,000\n\nNext steps\nAgree the guest list with both families\nDue 2 Ter 2019 E.C.\nChoose the caterer and book a tasting\nDue 7 Ter 2019 E.C.\nBook photographer and videographer\nDue 12 Ter 2019 E.C.\nStill to find\n\nYou have not requested these yet.\n\nDecoration\nMusic and DJ\nWedding cars\nCakes\nBeauty and attire\nHome\nMy events\nAlerts\n3\nMe\nAbel and Meron’s wedding",
+  "url": "customer/index.html#/event/e1",
+  "title": "Abel and Meron’s wedding | Eventra prototype",
+  "h1": "Abel and Meron’s wedding",
+  "h2": [
+   "Budget",
+   "Next steps",
+   "Still to find"
+  ],
+  "badges": [],
+  "errors": []
+ },
+ "16-budget": {
+  "text": "Skip to main content\nPrototype. Fictional data. Nothing is saved or sent.\nAll prototypes\nReset demo\nAbel and Meron’s wedding\nOverview\nVendors\nTasks\nBudget\nGuests\n\nPlanned budget\n\nETB 653,000\n\nSuggested split for a 320-guest wedding. Edit it to match your plan.\n\nVenues\n85,000 of ETB 200,000\nCatering\n0 of ETB 240,000\nPhoto and video\n35,000 of ETB 60,000\nDecoration\n0 of ETB 60,000\nMusic and DJ\n0 of ETB 30,000\nWedding cars\n0 of ETB 15,000\nCakes\n0 of ETB 8,000\nBeauty and attire\n0 of ETB 40,000\nHome\nMy events\nAlerts\n3\nMe\nAbel and Meron’s wedding",
+  "url": "customer/index.html#/event/e1?tab=budget",
+  "title": "Abel and Meron’s wedding | Eventra prototype",
+  "h1": "Abel and Meron’s wedding",
+  "h2": [],
+  "badges": [],
+  "errors": []
+ },
+ "17-guests": {
+  "text": "Skip to main content\nPrototype. Fictional data. Nothing is saved or sent.\nAll prototypes\nReset demo\nAbel and Meron’s wedding\nOverview\nVendors\nTasks\nBudget\nGuests\n\nReplies (people)\n\n32 coming\n\nShare invite\nPreview invite\n(opens in a new tab)\n\n32 coming · 7 maybe · 9 declined · 11 no reply\n\nCheck-in mode\nGuest list (fictional names)\nGuest\tReply\nSelam Tadesse\nGroom · party of 4 · table 1\t\nAccepted\nHanna Alemu\nBride · party of 1 · table 2\t\nAccepted\nKaleb Kebede\nGroom · party of 4 · table 3\t\nAccepted\nLiya Assefa\nBride · party of 2 · table 4\t\nDeclined\nDagim Haile\nGroom · party of 2\t\nMaybe\nBethel Desta\nBride · party of 4 · table 6\t\nPending\nNahom Mulugeta\nGroom · party of 3 · table 7\t\nAccepted\nSaron Bekele\nBride · party of 4 · table 8\t\nAccepted\nEyob Girma\nGroom · party of 2 · table 1\t\nAccepted\nTigist Wolde\nBride · party of 2\t\nDeclined\nBiruk Tadesse\nGroom · party of 2 · table 3\t\nMaybe\nMahlet Alemu\nBride · party of 2 · table 4\t\nPending\nHenok Kebede\nGroom · party of 4 · table 5\t\nAccepted\nRediet Assefa\nBride · party of 1 · table 6\t\nAccepted\nFitsum Haile\nGroom · party of 3\t\nAccepted\nBezawit Desta\nBride · party of 1 · table 8\t\nDeclined\nAmanuel Mulugeta\nGroom · party of 2 · table 1\t\nMaybe\nAbel Bekele\nBride · party of 1 · table 2\t\nPending\nMeron Girma\nGroom · party of 3 · table 3\t\nAccepted\nYonas Wolde\nBride · party of 1\t\nAccepted\nSelam Tadesse\nGroom · party of 2 · table 5\t\nAccepted\nHanna Alemu\nBride · party of 4 · table 6\t\nDeclined\nKaleb Kebede\nGroom · party of 1 · table 7\t\nMaybe\nLiya Assefa\nBride · party of 4 · table 8\t\nPending\nHome\nMy events\nAlerts\n3\nMe\nAbel and Meron’s wedding",
+  "url": "customer/index.html#/event/e1?tab=guests",
+  "title": "Abel and Meron’s wedding | Eventra prototype",
+  "h1": "Abel and Meron’s wedding",
+  "h2": [],
+  "badges": [
+   "Accepted",
+   "Declined",
+   "Maybe",
+   "Pending"
+  ],
+  "errors": []
+ },
+ "18-checkin": {
+  "text": "Skip to main content\nPrototype. Fictional data. Nothing is saved or sent.\nAll prototypes\nReset demo\nCheck-in\nWorks offline. The guest list is saved on this phone. Check-ins sync when you are back online.\n\nArrived\n\n0 of 12 invited parties\n\nSample code. Real QR scanning is not part of this prototype.\n\nFind a guest\nSelam Tadesse\nParty of 4 · table 1\nCheck in\nSelam Tadesse\nHanna Alemu\nParty of 1 · table 2\nCheck in\nHanna Alemu\nKaleb Kebede\nParty of 4 · table 3\nCheck in\nKaleb Kebede\nNahom Mulugeta\nParty of 3 · table 7\nCheck in\nNahom Mulugeta\nSaron Bekele\nParty of 4 · table 8\nCheck in\nSaron Bekele\nEyob Girma\nParty of 2 · table 1\nCheck in\nEyob Girma\nHenok Kebede\nParty of 4 · table 5\nCheck in\nHenok Kebede\nRediet Assefa\nParty of 1 · table 6\nCheck in\nRediet Assefa\nFitsum Haile\nParty of 3\nCheck in\nFitsum Haile\nMeron Girma\nParty of 3 · table 3\nCheck in\nMeron Girma\nYonas Wolde\nParty of 1\nCheck in\nYonas Wolde\nSelam Tadesse\nParty of 2 · table 5\nCheck in\nSelam Tadesse\nCheck-in",
+  "url": "customer/index.html#/checkin/e1",
+  "title": "Check-in | Eventra prototype",
+  "h1": "Check-in",
+  "h2": [],
+  "badges": [],
+  "errors": []
+ },
+ "19-rsvp": {
+  "text": "Skip to main content\nPrototype. Fictional data. Nothing is saved or sent.\nAll prototypes\nReset demo\n\nYou are invited to the wedding of\n\nAbel and Meron\n\n9 Miazia 2019 E.C.\n\n17 Apr 2027\n\nSheba Garden Hall (fictional), Bole, Addis Ababa\n\nWill you come?\nYour name\nYour reply\nYes, I will come\nMaybe, I will confirm later\nSorry, I cannot come\nPeople coming, including you\nA message for the couple (optional)\nSend my reply\n\nWe use your name only to tell the couple your reply. This is a prototype: nothing is sent.",
+  "url": "customer/rsvp.html",
+  "title": "You are invited | Eventra prototype",
+  "h1": "Abel and Meron",
+  "h2": [
+   "Will you come?"
+  ],
+  "badges": [],
+  "errors": []
+ },
+ "20-error-state": {
+  "text": "Skip to main content\nPrototype. Fictional data. Nothing is saved or sent.\nAll prototypes\nReset demo\nVenues\nSearch by name\nSub-city\nAll sub-cities\nBole\nYeka\nKirkos\nArada\nLideta\nNifas Silk-Lafto\nKolfe Keranio\nGullele\nAddis Ketema\nAkaky Kaliti\nLemi Kura\nSort by\nTop rated\nPrice: low to high\nPrice: high to low\n\nSomething went wrong\n\nWe could not load this page. Your data is safe. Check your connection and try again.\n\nTry again\nHome\nMy events\nAlerts\n3\nMe\nVenues",
+  "url": "customer/index.html#/category/venue",
+  "title": "Venues | Eventra prototype",
+  "h1": "Venues",
+  "h2": [
+   "Something went wrong"
+  ],
+  "badges": [],
+  "errors": []
+ },
+ "21-amharic-draft": {
+  "text": "Skip to main content\nPrototype. Fictional data. Nothing is saved or sent.\nAll prototypes\nReset demo\nE\nEventra\nAmharic text is a draft and needs native-speaker review.\nAT\nAbel Tadesse\n\n+251 000 000 020\n\nLanguage\nEnglish\nአማርኛ (draft, needs native review)\nShow dates in\nWe always show both. This sets which comes first.\nEthiopian calendar first\nGregorian calendar first\nTell me by\nSMS\nPush notification\nTelegram\nPrivacy and data\nSign out\nመነሻ\nዝግጅቶቼ\nማሳወቂያ\n3\nእኔ\nMe",
+  "url": "customer/index.html#/me",
+  "title": "Me | Eventra prototype",
+  "h1": "Abel Tadesse",
+  "h2": [],
+  "badges": [],
+  "errors": []
+ },
+ "30-vendor-dashboard": {
+  "text": "Skip to main content\nPrototype. Fictional data. Nothing is saved or sent.\nAll prototypes\nReset demo\nE\nEventra\nVendor portal\nWork\nDashboard\nRequests\n2 waiting:\n2\nAvailability\nBusiness\nServices and prices\nEarnings\nReviews\nProfile and verification\nIa\nInjera and Co. (fictional)\nCatering vendor\nGood morning, Injera and Co.\nNew requests\n2\nreply within 4 hours\nQuotes waiting for customer\n1\nConfirmed events\n1\nNeeds your reply\nSee all\nAbel Tadesse\nWedding · 320 guests · 17 Apr 2027\nReply overdue 1 d\nLiya Girma\nWedding · 150 guests · 13 Feb 2027\nReply within 1 h\nComing up\nBethel Kebede\n220 guests\n30 Jan 2027\n22 Ter 2019 E.C.\nProfile health\n\nComplete profiles get more requests. Add 3 more portfolio photos to reach 100%.\n\nDashboard",
+  "url": "vendor/index.html#/dashboard",
+  "title": "Dashboard | Vendor portal prototype",
+  "h1": "Good morning, Injera and Co.",
+  "h2": [
+   "Needs your reply",
+   "Coming up",
+   "Profile health"
+  ],
+  "badges": [
+   "Reply overdue 1 d",
+   "Reply within 1 h"
+  ],
+  "errors": []
+ },
+ "31-vendor-request": {
+  "text": "Skip to main content\nPrototype. Fictional data. Nothing is saved or sent.\nAll prototypes\nReset demo\nE\nEventra\nVendor portal\nWork\nDashboard\nRequests\n2 waiting:\n2\nAvailability\nBusiness\nServices and prices\nEarnings\nReviews\nProfile and verification\nIa\nInjera and Co. (fictional)\nCatering vendor\nRequests / Abel Tadesse\nAbel Tadesse\nRequested\nRequest\nEvent\nWedding\nDate\n17 Apr 2027\n9 Miazia 2019 E.C.\nGuests\n320\nPackage asked\nClassic\nSent via\nPlanning team\nNote from customer\nPlease include a fasting-day menu option for the elders.\nCustomer phone is hidden until the booking is confirmed.\nSend a quotation\nPrice per guest (ETB)\nClassic package starts at 450\nExtras (ETB) (optional)\nSetup, service staff, transport\nQuote valid until\nTerms (optional)\n320 guests × ETB 450\nETB 144,000\n\nDeposit 20%: ETB 28,800\n\nSend quotation\nDecline request\nAbel Tadesse",
+  "url": "vendor/index.html#/inbox/r1",
+  "title": "Abel Tadesse | Vendor portal prototype",
+  "h1": "Abel Tadesse",
+  "h2": [
+   "Request",
+   "Send a quotation"
+  ],
+  "badges": [
+   "Requested"
+  ],
+  "errors": []
+ },
+ "32-vendor-quote-sent": {
+  "text": "Skip to main content\nPrototype. Fictional data. Nothing is saved or sent.\nAll prototypes\nReset demo\nE\nEventra\nVendor portal\nWork\nDashboard\nRequests\n2 waiting:\n2\nAvailability\nBusiness\nServices and prices\nEarnings\nReviews\nProfile and verification\nIa\nInjera and Co. (fictional)\nCatering vendor\nRequests\nQuote requests\nCustomer\n\tEvent date\n\tGuests\n\tPackage\n\tFrom\n\tStatus\n\nNahom Wolde\t21 Nov 2026\n12 Hedar 2019 E.C.\t180\tClassic\tCustomer\t\nCompleted\nBethel Kebede\t30 Jan 2027\n22 Ter 2019 E.C.\t220\tClassic\tCustomer\t\nConfirmed\nLiya Girma\t13 Feb 2027\n6 Yekatit 2019 E.C.\t150\tEssential\tCustomer\t\nRequested\n\nReply within 1 h\nDagim Haile\t6 Mar 2027\n27 Yekatit 2019 E.C.\t400\tPremium\tCustomer\t\nQuote received\nAbel Tadesse\t17 Apr 2027\n9 Miazia 2019 E.C.\t320\tClassic\tPlanning team\t\nQuote received\nShowing 1 to 5 of 5\nRequests\nQuotation sent. The customer is notified.",
+  "url": "vendor/index.html#/inbox",
+  "title": "Requests | Vendor portal prototype",
+  "h1": "Requests",
+  "h2": [],
+  "badges": [
+   "Completed",
+   "Confirmed",
+   "Requested",
+   "Reply within 1 h",
+   "Quote received"
+  ],
+  "errors": []
+ },
+ "33-vendor-availability": {
+  "text": "Skip to main content\nPrototype. Fictional data. Nothing is saved or sent.\nAll prototypes\nReset demo\nE\nEventra\nVendor portal\nWork\nDashboard\nRequests\n2 waiting:\n2\nAvailability\nBusiness\nServices and prices\nEarnings\nReviews\nProfile and verification\nIa\nInjera and Co. (fictional)\nCatering vendor\nAvailability\n\nCustomers cannot request dates you block. Confirmed bookings block automatically.\n\nBlock dates\nFrom\nTo\nReason (optional)\nBlock these dates\nUnavailable dates\nBethel Kebede\nConfirmed booking\n30 Jan 2027\n22 Ter 2019 E.C.\nFamily wedding\n8 Jan 2027 to 10 Jan 2027\nRemove\nblock Family wedding\nAvailability\nQuotation sent. The customer is notified.",
+  "url": "vendor/index.html#/calendar",
+  "title": "Availability | Vendor portal prototype",
+  "h1": "Availability",
+  "h2": [
+   "Block dates",
+   "Unavailable dates"
+  ],
+  "badges": [],
+  "errors": []
+ },
+ "34-vendor-earnings": {
+  "text": "Skip to main content\nPrototype. Fictional data. Nothing is saved or sent.\nAll prototypes\nReset demo\nE\nEventra\nVendor portal\nWork\nDashboard\nRequests\n2 waiting:\n2\nAvailability\nBusiness\nServices and prices\nEarnings\nReviews\nProfile and verification\nIa\nInjera and Co. (fictional)\nCatering vendor\nEarnings\nExport CSV\nCustomers pay you directly. Eventra records the payments and invoices commission separately. Eventra never holds your money.\nAgreed value (ETB)\n180,000\nPayments recorded (ETB)\n110,700\nCommission owed to Eventra (ETB)\n18,000\ninvoiced after the event\nBookings\nYour confirmed and completed bookings\nCustomer\n\tEvent date\n\tAgreed (ETB)\n\tRecorded (ETB)\n\tStatus\n\nBethel Kebede\t30 Jan 2027\n22 Ter 2019 E.C.\t99,000\t29,700\t\nConfirmed\nNahom Wolde\t21 Nov 2026\n12 Hedar 2019 E.C.\t81,000\t81,000\t\nCompleted\nShowing 1 to 2 of 2\nEarnings",
+  "url": "vendor/index.html#/earnings",
+  "title": "Earnings | Vendor portal prototype",
+  "h1": "Earnings",
+  "h2": [
+   "Bookings"
+  ],
+  "badges": [
+   "Confirmed",
+   "Completed"
+  ],
+  "errors": []
+ },
+ "40-admin-dashboard": {
+  "text": "Skip to main content\nPrototype. Fictional data. Nothing is saved or sent.\nAll prototypes\nReset demo\nE\nEventra\nBack office\nOverview\nDashboard\nOperations board\n3 waiting:\n3\nMarketplace\nVendors\n3 waiting:\n3\nBookings\nCalendar\nCustomers\nMoney and insight\nFinance\nReports\nPlatform\nContent\nSettings\nStaff and roles\nAudit log\nBH\nBiruk Hailu (demo)\nOperations\nDemo: view as\nSuper admin\nOperations\nConcierge\nFinance\nContent editor\nSupport\nAnalyst\nDashboard\nOpen reports\nDate range\nLast 4 weeks\nLast 8 weeks\nLast 12 weeks\n\nSynthetic data. Weeks start Monday.\n\nBooked value, last 12 weeks\n\n2,073,600 ETB\n\nNo earlier period to compare yet\n\nValue of confirmed bookings. Eventra does not hold this money. It is paid to vendors directly.\n\nQuote requests\n472\nNo earlier period yet\nBookings confirmed\n177\nQuote to booking 46%\nCommission accrued\n212,900\nETB, not yet invoiced\nMedian vendor reply\n5.2 h\n0.8 h slower than target\n(needs attention)\nRequests and bookings per week\n\nBoth are counts, same axis\n\nView as table\n0\n25\n50\n75\n100\n5 Oct\n19 Oct\n2 Nov\n16 Nov\n30 Nov\n21 Dec\nRequests\nBookings\n\nUse left and right arrow keys to move between points. A table view is available.\n\nRequests\nBookings\nSynthetic data for the prototype.\nBooked value per week (ETB)\nView as table\n0\n125K\n250K\n375K\n500K\n5 Oct\n19 Oct\n2 Nov\n16 Nov\n30 Nov\n21 Dec\n\nUse left and right arrow keys to move between points. A table view is available.\n\nSynthetic data for the prototype.\nCustomer booking funnel\n\nLast 12 weeks, scaled\n\nView as table\nVisited vendor page\n4,820\nRequested a quote\n612 · 13% of previous step\nReceived a quote\n468 · 76% of previous step\nAccepted a quote\n214 · 46% of previous step\nPaid a deposit\n171 · 80% of previous step\nSynthetic data. Stages are in order, so darker means later.\nBookings by category\nView as table\nCatering\n71\nVenues\n58\nPhoto and video\n49\nDecoration\n33\nMusic and DJ\n28\nBeauty and attire\n24\nCakes\n22\nWedding cars\n19\nSynthetic data. Ranked high to low.\nNeeds attention\nOpen operations board\n3 vendors waiting for approval\nOldest waiting 3 days\n3 quote requests over the 4-hour reply target\nAssign a concierge or nudge the vendor\n2 payments need review\nCash and unconfirmed payments\n1 open dispute\nCake did not match design\nDashboard",
+  "url": "admin/index.html#/dashboard",
+  "title": "Dashboard | Back office prototype",
+  "h1": "Dashboard",
+  "h2": [
+   "Requests and bookings per week",
+   "Booked value per week (ETB)",
+   "Customer booking funnel",
+   "Bookings by category",
+   "Needs attention"
+  ],
+  "badges": [
+   ""
+  ],
+  "errors": []
+ },
+ "41-admin-ops": {
+  "text": "Skip to main content\nPrototype. Fictional data. Nothing is saved or sent.\nAll prototypes\nReset demo\nE\nEventra\nBack office\nOverview\nDashboard\nOperations board\n3 waiting:\n3\nMarketplace\nVendors\n3 waiting:\n3\nBookings\nCalendar\nCustomers\nMoney and insight\nFinance\nReports\nPlatform\nContent\nSettings\nStaff and roles\nAudit log\nBH\nBiruk Hailu (demo)\nOperations\nDemo: view as\nSuper admin\nOperations\nConcierge\nFinance\nContent editor\nSupport\nAnalyst\nOperations board\nShow only mine\n\nEvery open booking, grouped by what has to happen next. Cards show how long they have waited.\n\nNew requests\n2\n\nVendor should reply in 4 hours\n\nEVT-26003\nConcierge\n\nInjera and Co. (fictional)\n\nCatering\n\nOver SLA 1 d\nEVT-26007\nConcierge\n\nGursha Events (fictional)\n\nCatering\n\nOver SLA 6 h\nQuote sent\n2\n\nCustomer should answer in 72 hours\n\nEVT-26002\n\nLens and Light Studio (fictional)\n\nPhoto and video\n\nOn time 20 h\nEVT-26006\n\nMeskel Square Hall (fictional)\n\nVenues\n\nDue soon 2 d\nAwaiting deposit\n1\n\nDate held for 72 hours\n\nEVT-26005\n\nHabesha Feast Catering (fictional)\n\nCatering\n\nOn time 1 d\nNeeds action\n1\n\nDisputes and cancellations\n\nEVT-26010\n\nSweet Tizita Bakery (fictional)\n\nCakes\n\nOver SLA 2 d\nOperations board",
+  "url": "admin/index.html#/ops",
+  "title": "Operations board | Back office prototype",
+  "h1": "Operations board",
+  "h2": [
+   "New requests2",
+   "Quote sent2",
+   "Awaiting deposit1",
+   "Needs action1"
+  ],
+  "badges": [
+   "2",
+   "Concierge",
+   "Over SLA 1 d",
+   "Over SLA 6 h",
+   "On time 20 h",
+   "Due soon 2 d",
+   "1",
+   "On time 1 d"
+  ],
+  "errors": []
+ },
+ "42-admin-vendor-queue": {
+  "text": "Skip to main content\nPrototype. Fictional data. Nothing is saved or sent.\nAll prototypes\nReset demo\nE\nEventra\nBack office\nOverview\nDashboard\nOperations board\n3 waiting:\n3\nMarketplace\nVendors\n3 waiting:\n3\nBookings\nCalendar\nCustomers\nMoney and insight\nFinance\nReports\nPlatform\nContent\nSettings\nStaff and roles\nAudit log\nBH\nBiruk Hailu (demo)\nOperations\nDemo: view as\nSuper admin\nOperations\nConcierge\nFinance\nContent editor\nSupport\nAnalyst\nVendors\nApproval queue (3)\nAll vendors\nNyala Caterers (fictional)\nIn review\n\nCatering · Akaky Kaliti\n\n 3 documents to review\n\nOver SLA 3 d\n\nWegen Decor (fictional)\nIn review\n\nDecoration · Addis Ketema\n\n 2 documents to review\n\nOn time 2 d\n\nDire Studio (fictional)\nIn review\n\nPhoto and video · Lemi Kura\n\n 3 documents to review\n\nOn time 1 d\n\nVendors",
+  "url": "admin/index.html#/vendors",
+  "title": "Vendors | Back office prototype",
+  "h1": "Vendors",
+  "h2": [],
+  "badges": [
+   "In review",
+   "Over SLA 3 d",
+   "On time 2 d",
+   "On time 1 d"
+  ],
+  "errors": []
+ },
+ "43-admin-vendor-review": {
+  "text": "Skip to main content\nPrototype. Fictional data. Nothing is saved or sent.\nAll prototypes\nReset demo\nE\nEventra\nBack office\nOverview\nDashboard\nOperations board\n3 waiting:\n3\nMarketplace\nVendors\n3 waiting:\n3\nBookings\nCalendar\nCustomers\nMoney and insight\nFinance\nReports\nPlatform\nContent\nSettings\nStaff and roles\nAudit log\nBH\nBiruk Hailu (demo)\nOperations\nDemo: view as\nSuper admin\nOperations\nConcierge\nFinance\nContent editor\nSupport\nAnalyst\nVendors / Nyala Caterers (fictional)\nNyala Caterers (fictional)\nIn review\nProfile\nCategory\nCatering\nSub-city\nAkaky Kaliti\nContact\n+251 000 000 033\nLanguages\nAmharic, English\nCommission\n10% (placeholder)\nJoined\n8 Jan 2026\n30 Tahsas 2018 E.C.\nDocuments\nTrade licence\n\nPending\nApprove\nTrade licence\nReject\nTrade licence\nTax ID (TIN)\n\nPending\nApprove\nTax ID (TIN)\nReject\nTax ID (TIN)\nOwner ID\n\nPending\nApprove\nOwner ID\nReject\nOwner ID\nDecision\n\nApprove only after every document is approved. The vendor is told by SMS.\n\nApprove vendor\n\n Approve every document first.\n\nNyala Caterers (fictional)",
+  "url": "admin/index.html#/vendors/v24",
+  "title": "Nyala Caterers (fictional) | Back office prototype",
+  "h1": "Nyala Caterers (fictional)",
+  "h2": [
+   "Profile",
+   "Documents"
+  ],
+  "badges": [
+   "In review",
+   "Pending"
+  ],
+  "errors": []
+ },
+ "44-admin-vendor-approved": {
+  "text": "Skip to main content\nPrototype. Fictional data. Nothing is saved or sent.\nAll prototypes\nReset demo\nE\nEventra\nBack office\nOverview\nDashboard\nOperations board\n3 waiting:\n3\nMarketplace\nVendors\n3 waiting:\n3\nBookings\nCalendar\nCustomers\nMoney and insight\nFinance\nReports\nPlatform\nContent\nSettings\nStaff and roles\nAudit log\nBH\nBiruk Hailu (demo)\nOperations\nDemo: view as\nSuper admin\nOperations\nConcierge\nFinance\nContent editor\nSupport\nAnalyst\nVendors / Nyala Caterers (fictional)\nNyala Caterers (fictional)\nApproved\nProfile\nCategory\nCatering\nSub-city\nAkaky Kaliti\nContact\n+251 000 000 033\nLanguages\nAmharic, English\nCommission\n10% (placeholder)\nJoined\n8 Jan 2026\n30 Tahsas 2018 E.C.\nDocuments\nTrade licence\n\nApproved\nTax ID (TIN)\n\nApproved\nOwner ID\n\nApproved\nSuspend vendor\nVendor approved. They are told by SMS.\nVendor approved. They are told by SMS.",
+  "url": "admin/index.html#/vendors/v24",
+  "title": "Nyala Caterers (fictional) | Back office prototype",
+  "h1": "Nyala Caterers (fictional)",
+  "h2": [
+   "Profile",
+   "Documents"
+  ],
+  "badges": [
+   "Approved"
+  ],
+  "errors": []
+ },
+ "45-admin-finance": {
+  "text": "Skip to main content\nPrototype. Fictional data. Nothing is saved or sent.\nAll prototypes\nReset demo\nE\nEventra\nBack office\nOverview\nDashboard\nOperations board\n3 waiting:\n3\nMarketplace\nVendors\n2 waiting:\n2\nBookings\nCalendar\nCustomers\nMoney and insight\nFinance\nReports\nPlatform\nContent\nSettings\nStaff and roles\nAudit log\nBH\nBiruk Hailu (demo)\nFinance\nDemo: view as\nSuper admin\nOperations\nConcierge\nFinance\nContent editor\nSupport\nAnalyst\nFinance\nEventra does not hold customer money. Customers pay vendors directly. This page checks those records and tracks the commission vendors owe Eventra. Commission is invoiced outside the app.\nPayments recorded (ETB)\n143,700\nWaiting for review\n2\noldest 10 days\n(needs attention)\nCommission accrued (ETB)\n8,800\nCommission invoiced (ETB)\n1,800\nNeeds review (2)\nAll payments\nCommissions\nPayments to review\n\nCustomers record a payment, the vendor confirms it. Anything unconfirmed after 3 days, or paid in cash, lands here.\n\nPayments needing review\nReference\n\tBooking\n\tVendor paid\n\tMethod\n\tDate\n\tAmount (ETB)\n\tStatus\n\tAction\nCASH-0412\tEVT-26008\tZewditu Decor (fictional)\tCash\t10 Dec 2026\n1 Tahsas 2019 E.C.\t19,600\t\nNeeds review\t\nMark confirmed\nCASH-0412\nQuery\nCASH-0412\n\nTB8X11PL0\tEVT-26013\tGonder Limo (fictional)\tTelebirr\t10 Oct 2026\n30 Meskerem 2019 E.C.\t4,200\t\nPending\t\nMark confirmed\nTB8X11PL0\nQuery\nTB8X11PL0\nShowing 1 to 2 of 2\nFinance",
+  "url": "admin/index.html#/finance",
+  "title": "Finance | Back office prototype",
+  "h1": "Finance",
+  "h2": [
+   "Payments to review"
+  ],
+  "badges": [
+   "Needs review",
+   "Pending"
+  ],
+  "errors": []
+ },
+ "45b-admin-payment-confirmed": {
+  "text": "Skip to main content\nPrototype. Fictional data. Nothing is saved or sent.\nAll prototypes\nReset demo\nE\nEventra\nBack office\nOverview\nDashboard\nOperations board\n3 waiting:\n3\nMarketplace\nVendors\n2 waiting:\n2\nBookings\nCalendar\nCustomers\nMoney and insight\nFinance\nReports\nPlatform\nContent\nSettings\nStaff and roles\nAudit log\nBH\nBiruk Hailu (demo)\nFinance\nDemo: view as\nSuper admin\nOperations\nConcierge\nFinance\nContent editor\nSupport\nAnalyst\nFinance\nEventra does not hold customer money. Customers pay vendors directly. This page checks those records and tracks the commission vendors owe Eventra. Commission is invoiced outside the app.\nPayments recorded (ETB)\n163,300\nWaiting for review\n1\noldest 10 days\n(needs attention)\nCommission accrued (ETB)\n8,800\nCommission invoiced (ETB)\n1,800\nNeeds review (1)\nAll payments\nCommissions\nPayments to review\n\nCustomers record a payment, the vendor confirms it. Anything unconfirmed after 3 days, or paid in cash, lands here.\n\nPayments needing review\nReference\n\tBooking\n\tVendor paid\n\tMethod\n\tDate\n\tAmount (ETB)\n\tStatus\n\tAction\nTB8X11PL0\tEVT-26013\tGonder Limo (fictional)\tTelebirr\t10 Oct 2026\n30 Meskerem 2019 E.C.\t4,200\t\nPending\t\nMark confirmed\nTB8X11PL0\nQuery\nTB8X11PL0\nShowing 1 to 1 of 1\nPayment CASH-0412 confirmed\nPayment CASH-0412 confirmed",
+  "url": "admin/index.html#/finance",
+  "title": "Finance | Back office prototype",
+  "h1": "Finance",
+  "h2": [
+   "Payments to review"
+  ],
+  "badges": [
+   "Pending"
+  ],
+  "errors": []
+ },
+ "46-admin-report": {
+  "text": "Skip to main content\nPrototype. Fictional data. Nothing is saved or sent.\nAll prototypes\nReset demo\nE\nEventra\nBack office\nOverview\nDashboard\nOperations board\n3 waiting:\n3\nMarketplace\nVendors\n2 waiting:\n2\nBookings\nCalendar\nCustomers\nMoney and insight\nFinance\nReports\nPlatform\nContent\nSettings\nStaff and roles\nAudit log\nBH\nBiruk Hailu (demo)\nOperations\nDemo: view as\nSuper admin\nOperations\nConcierge\nFinance\nContent editor\nSupport\nAnalyst\nReports\nExport CSV\nDate range\nLast 4 weeks\nLast 8 weeks\nLast 12 weeks\nReport\nBooking funnel\nBookings by category\nRequests and bookings over time\nDemand by sub-city\nBooked value and commission\n\nSynthetic data. Weeks start Monday.\n\nBookings by category\n\nLast 12 weeks, ranked\n\nView as table\nCatering\n71\nVenues\n58\nPhoto and video\n49\nDecoration\n33\nMusic and DJ\n28\nBeauty and attire\n24\nCakes\n22\nWedding cars\n19\nSynthetic prototype data.\n\nAll numbers are synthetic. Exports contain no customer names. Dates appear in both calendars.\n\nReports",
+  "url": "admin/index.html#/reports?r=category",
+  "title": "Reports | Back office prototype",
+  "h1": "Reports",
+  "h2": [
+   "Bookings by category"
+  ],
+  "badges": [],
+  "errors": []
+ },
+ "47-admin-denied": {
+  "text": "Skip to main content\nPrototype. Fictional data. Nothing is saved or sent.\nAll prototypes\nReset demo\nE\nEventra\nBack office\nOverview\nDashboard\nOperations board\n3 waiting:\n3\nMarketplace\nVendors\n2 waiting:\n2\nBookings\nCalendar\nCustomers\nMoney and insight\nFinance\nReports\nPlatform\nContent\nSettings\nStaff and roles\nAudit log\nBH\nBiruk Hailu (demo)\nAnalyst\nDemo: view as\nSuper admin\nOperations\nConcierge\nFinance\nContent editor\nSupport\nAnalyst\nSettings\nYou do not have access to this page\n\nYour role (Analyst) does not include the “settings.edit” permission. Ask a super admin to change your role if you need it.\n\nBack to dashboard\nSettings",
+  "url": "admin/index.html#/settings",
+  "title": "Settings | Back office prototype",
+  "h1": "Settings",
+  "h2": [
+   "You do not have access to this page"
+  ],
+  "badges": [],
+  "errors": []
+ },
+ "48-admin-act-as-reason": {
+  "text": "Skip to main content\nPrototype. Fictional data. Nothing is saved or sent.\nAll prototypes\nReset demo\nE\nEventra\nBack office\nOverview\nDashboard\nOperations board\n3 waiting:\n3\nMarketplace\nVendors\n2 waiting:\n2\nBookings\nCalendar\nCustomers\nMoney and insight\nFinance\nReports\nPlatform\nContent\nSettings\nStaff and roles\nAudit log\nBH\nBiruk Hailu (demo)\nOperations\nDemo: view as\nSuper admin\nOperations\nConcierge\nFinance\nContent editor\nSupport\nAnalyst\nBookings / EVT-26002\nEVT-26002\nAct as vendor\nQuote received\nSummary\nCustomer\nAbel Tadesse\nCustomer phone\n+251 000 000 020\nVendor\nLens and Light Studio (fictional)\nEvent\nAbel and Meron’s wedding\nEvent date\n17 Apr 2027\n9 Miazia 2019 E.C.\nAgreed value\nETB 35,000\nPayments recorded\nETB 0\nDeposit\nETB 7,000\nProgress\nrequested\nquoted\n(current)\nawaiting deposit\nconfirmed\nin service\ncompleted\nPayments recorded\n\nCustomers pay vendors directly. These are records, not money held by Eventra.\n\nNo payments recorded yet.\n\nStaff actions\nSend reminder to vendor\nCancel booking\nEVT-26002\nAct as Lens and Light Studio (fictional)\n\nEverything you do is recorded as staff action on behalf of the vendor. The vendor can see it.\n\nWhy are you acting for them?\nFor example: vendor phoned with the quote.\nStart acting as vendor\nCancel",
+  "url": "admin/index.html#/bookings/b2",
+  "title": "EVT-26002 | Back office prototype",
+  "h1": "EVT-26002",
+  "h2": [
+   "Summary",
+   "Progress",
+   "Payments recorded",
+   "Staff actions"
+  ],
+  "badges": [
+   "Quote received"
+  ],
+  "errors": []
+ },
+ "49-admin-acting-banner": {
+  "text": "Skip to main content\nPrototype. Fictional data. Nothing is saved or sent.\nAll prototypes\nReset demo\nE\nEventra\nBack office\nOverview\nDashboard\nOperations board\n3 waiting:\n3\nMarketplace\nVendors\n2 waiting:\n2\nBookings\nCalendar\nCustomers\nMoney and insight\nFinance\nReports\nPlatform\nContent\nSettings\nStaff and roles\nAudit log\nBH\nBiruk Hailu (demo)\nOperations\nActing as Lens and Light Studio (fictional). Your actions are recorded as staff actions on behalf of this vendor.\nStop acting\nDemo: view as\nSuper admin\nOperations\nConcierge\nFinance\nContent editor\nSupport\nAnalyst\nBookings / EVT-26002\nEVT-26002\nActing as vendor\nQuote received\nSummary\nCustomer\nAbel Tadesse\nCustomer phone\n+251 000 000 020\nVendor\nLens and Light Studio (fictional)\nEvent\nAbel and Meron’s wedding\nEvent date\n17 Apr 2027\n9 Miazia 2019 E.C.\nAgreed value\nETB 35,000\nPayments recorded\nETB 0\nDeposit\nETB 7,000\nProgress\nrequested\nquoted\n(current)\nawaiting deposit\nconfirmed\nin service\ncompleted\nPayments recorded\n\nCustomers pay vendors directly. These are records, not money held by Eventra.\n\nNo payments recorded yet.\n\nStaff actions\nSend reminder to vendor\nCancel booking\nYou are now acting as Lens and Light Studio (fictional)\nYou are now acting as Lens and Light Studio (fictional)",
+  "url": "admin/index.html#/bookings/b2",
+  "title": "EVT-26002 | Back office prototype",
+  "h1": "EVT-26002",
+  "h2": [
+   "Summary",
+   "Progress",
+   "Payments recorded",
+   "Staff actions"
+  ],
+  "badges": [
+   "Quote received"
+  ],
+  "errors": []
+ },
+ "50-admin-audit": {
+  "text": "Skip to main content\nPrototype. Fictional data. Nothing is saved or sent.\nAll prototypes\nReset demo\nE\nEventra\nBack office\nOverview\nDashboard\nOperations board\n3 waiting:\n3\nMarketplace\nVendors\n2 waiting:\n2\nBookings\nCalendar\nCustomers\nMoney and insight\nFinance\nReports\nPlatform\nContent\nSettings\nStaff and roles\nAudit log\nBH\nBiruk Hailu (demo)\nSuper admin\nActing as Lens and Light Studio (fictional). Your actions are recorded as staff actions on behalf of this vendor.\nStop acting\nDemo: view as\nSuper admin\nOperations\nConcierge\nFinance\nContent editor\nSupport\nAnalyst\nAudit log\nExport CSV\n\nEvery staff action that changes data. Entries cannot be edited or deleted. Your own actions in this demo appear at the top.\n\nSearch actions and details\nAudit log\nWhen\n\tWho\n\tAction\n\tDetail\tAddress\n22 Dec 2026\n13 Tahsas 2019 E.C.\n15:48\tOperations (you, demo)\tbooking.act_as_vendor\tStarted acting as Lens and Light Studio (fictional) on EVT-26002. Reason: Vendor phoned with the quote\t10.0.0.99\n22 Dec 2026\n13 Tahsas 2019 E.C.\n15:48\tFinance (you, demo)\tpayment.reconcile\tCASH-0412 marked confirmed\t10.0.0.99\n22 Dec 2026\n13 Tahsas 2019 E.C.\n15:47\tOperations (you, demo)\tvendor.approve\tNyala Caterers (fictional) pending_review → approved\t10.0.0.99\n22 Dec 2026\n13 Tahsas 2019 E.C.\n15:47\tOperations (you, demo)\tvendor.doc.approved\tOwner ID for Nyala Caterers (fictional)\t10.0.0.99\n22 Dec 2026\n13 Tahsas 2019 E.C.\n15:47\tOperations (you, demo)\tvendor.doc.approved\tTax ID (TIN) for Nyala Caterers (fictional)\t10.0.0.99\n22 Dec 2026\n13 Tahsas 2019 E.C.\n15:47\tOperations (you, demo)\tvendor.doc.approved\tTrade licence for Nyala Caterers (fictional)\t10.0.0.99\n20 Dec 2026\n11 Tahsas 2019 E.C.\n08:41\tBiruk Hailu (demo)\tvendor.approve\tVendor “Nyala Caterers (fictional)” moved to pending_review → approved (undone: no)\t10.0.0.12\n20 Dec 2026\n11 Tahsas 2019 E.C.\n08:20\tMahlet Gebre (demo)\tbooking.act_as_vendor\tSent quotation on behalf of Lens and Light Studio (fictional) for EVT-26002. Reason: vendor phoned\t10.0.0.15\n19 Dec 2026\n10 Tahsas 2019 E.C.\n17:05\tHenok Teshome (demo)\tpayment.reconcile\tPayment CASH-0412 marked needs review; note: no receipt photo\t10.0.0.21\n19 Dec 2026\n10 Tahsas 2019 E.C.\n15:02\tHenok Teshome (demo)\treport.export_pii\tExported commissions CSV (5 rows, vendor contact columns included)\t10.0.0.21\nShowing 1 to 10 of 13\nPrevious\nPage 1 of 2\nNext\nAudit log",
+  "url": "admin/index.html#/audit",
+  "title": "Audit log | Back office prototype",
+  "h1": "Audit log",
+  "h2": [],
+  "badges": [],
+  "errors": []
+ }
+}

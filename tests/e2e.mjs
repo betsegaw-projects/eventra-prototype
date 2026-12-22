@@ -49,6 +49,8 @@ async function fresh(vp = { width: 390, height: 844 }, session = true) {
   await page.fill('#am', '7000'); await page.fill('#rf', 'TB-NEW-0001'); await page.click('#pf button[type=submit]'); await page.waitForSelector('text=We recorded your payment');
   ok(true, 'valid payment recorded and receipt shown');
   ok((await page.textContent('#main')).includes('Pending'), 'new payment shows pending (needs vendor confirmation)');
+  ok(!(await page.textContent('#main')).includes('Booking confirmed'), 'a pending payment does not show "Booking confirmed" (FR-BKG-07)');
+  await page.goto(`${BASE}/customer/index.html#/vendor/v9`); await page.waitForSelector('h1'); ok(!(await page.textContent('body')).includes('+251 000'), 'vendor phone stays hidden after a pending payment (BR-04)');
   ok(logs.length === 0, 'no console errors in booking/payment flow', logs.join('|')); await ctx.close(); }
 
 /* 2b. Radio-group validation must not crash (RSVP + review) */

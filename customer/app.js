@@ -260,7 +260,8 @@
         { name: 'pd', label: 'date', required: true, requiredMsg: 'Choose the date you paid' }])) return;
       var np = st('newPayments', []); np.push({ id: 'pn' + (np.length + 1), booking: b.id, amount: Math.round(+f.elements.am.value * 100), method: $('input[name=pm]:checked', f).value, ref: f.elements.rf.value.trim(), date: f.elements.pd.value, status: 'pending', paidTo: 'vendor' });
       S.set('newPayments', np);
-      var paidNow = paidSum(b.id); if (b.status === 'awaiting_deposit' && paidNow >= b.deposit) setBk(b.id, { status: 'confirmed' });
+      /* FR-BKG-07: only payments the vendor or staff confirmed can confirm the booking. A new payment is pending, so the booking stays awaiting_deposit. */
+      var okNow = paymentsFor(b.id).reduce(function (t, x) { return t + (x.status === 'successful' ? x.amount : 0); }, 0); if (b.status === 'awaiting_deposit' && okNow >= b.deposit) setBk(b.id, { status: 'confirmed' });
       location.hash = '#/receipt/' + b.id;
     });
     return { title: 'Record a payment' };
