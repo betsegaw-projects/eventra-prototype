@@ -146,7 +146,7 @@ Add `?state=error` to the venue list address to see the error state, “Somethin
 
 ## 2. Vendor portal
 
-The portal is for a fictional vendor, “Injera and Co.”, on a desktop or tablet. Eventra staff use the same screens to act for vendors who prefer the phone (see part 3.7).
+The portal is for a fictional vendor, “Injera and Co.”, on a desktop or tablet. This portal is for the vendors themselves. Eventra staff do not use it: when staff act for a vendor who prefers the phone, they do it from the back office, with a reason, a banner and an audit entry (see part 3.7).
 
 ### Who does what
 
