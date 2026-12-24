@@ -146,7 +146,17 @@ Add `?state=error` to the venue list address to see the error state, “Somethin
 
 ## 2. Vendor portal
 
-The portal is for a fictional vendor, “Injera and Co.”, on a desktop or tablet. Eventra staff use the same screens to act for vendors who prefer the phone (see part 3.5).
+The portal is for a fictional vendor, “Injera and Co.”, on a desktop or tablet. Eventra staff use the same screens to act for vendors who prefer the phone (see part 3.7).
+
+### Who does what
+
+| Person | Signs in with | What they do |
+|---|---|---|
+| Vendor owner, manager or staff | Phone number and SMS code | Manage their own profile, services, packages and blocked dates; answer requests, send quotations, update delivery status. See only their own business. |
+| Eventra staff | Email, password and an authenticator code | Run the marketplace in nine roles. `vendor_manager` approves vendors and sets commission; `finance_officer` confirms payments; `operations_manager` and `event_coordinator` handle bookings and can act for a vendor. |
+| Business owner | Staff login | Not a separate role in the spec. Most likely `super_admin` (everything) or `business_admin` (catalog, content, settings, reports). |
+
+At launch the spec expects staff to do most vendor work for them (“concierge mode”, decision D-02). The vendor portal is optional self-service, behind a switch (`vendor.self_service`). With the switch off, a vendor who tries to log in sees an explanatory message. This prototype shows the portal switched on; there is no vendor sign-in screen. The verification standard for vendors (licence, TIN or ID) is still an open question (Q-09).
 
 ### 2.1 Dashboard
 
