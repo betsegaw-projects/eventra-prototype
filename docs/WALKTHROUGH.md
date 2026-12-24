@@ -59,6 +59,16 @@ Open the customer app. It is designed for a phone; on a desktop, narrow the brow
 
 **What to notice:** the consent step is a real requirement, not decoration (spec FR-AUTH). The 48 px tap targets and the one-column layout are chosen for low-end phones.
 
+### Starting point: who Abel is and where his event comes from
+
+Abel Tadesse is a fictional private customer, one half of a couple planning their own wedding. He is not a planning company. (Planners who manage many clients' events are outside the MVP.)
+
+In real use the story before step 1.2 is: Abel signs up, opens **My events** and creates his wedding plan. In the demo that creating step is skipped. The event “Abel and Meron’s wedding” (17 Apr 2027, 320 guests, Bole) is already in the demo data, together with its tasks, budget, guests and a quote that is waiting. Signing in with any number always signs you in as Abel.
+
+**Optional: see the creating step.** Open **My events**, then **New event** (the button under the event card). Fill in the event name, the date, guests, area and budget, then choose **Create my plan**. Leaving the name or date empty shows the error summary. **Save as draft** skips validation.
+
+**Limit:** the form is a screen to look at, not a working feature. **Create my plan** shows “Plan created” and opens the existing Abel and Meron event, not a new one. Drafts are not stored either, so nothing new appears in My events.
+
 ### 1.2 Home and finding vendors
 
 After sign-in you land on Home: “Plan your wedding with trusted vendors”, with a section for “Your event” and “Find vendors”.
